@@ -1,0 +1,46 @@
+body {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    width: 20%;
+}
+
+.ufo-img {
+    width: 50%;
+}
+
+.title {
+    display: inline;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation-bar ul{
+    display: flex;
+    gap: 50px;
+    justify-content: end;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+ul li:hover {
+    cursor: pointer;
+}
+
+.current-page {
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
