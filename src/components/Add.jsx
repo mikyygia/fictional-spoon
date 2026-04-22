@@ -23,6 +23,8 @@ export default function Add(){
                 return;
             }
 
+            alert("successfully added a crewmate!");
+
             setName("");
             setSpeed("");
             setColor("");
@@ -146,13 +148,13 @@ export default function Add(){
                             <div>
                                 <input
                                     type="radio"    
-                                    id="rainbow"
+                                    id="brown"
                                     name="color"
-                                    value="rainbow"
-                                    checked={color === "rainbow"}
+                                    value="brown"
+                                    checked={color === "brown"}
                                     onChange={e => setColor(e.target.value)}
                                 />
-                                <label htmlFor="rainbow">rainbow</label>
+                                <label htmlFor="brown">rainbow</label>
                             </div>
                         </fieldset>
                     </div>
