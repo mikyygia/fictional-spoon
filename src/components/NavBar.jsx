@@ -6,8 +6,8 @@ export default function NavBar () {
         <div className="navigation-bar">
             <ul>
                 <li className="current-page"><Link to="/">home</Link></li>
-                <li><Link to="/add-crewmates">add</Link></li>
-                <li><Link to="/crewmates-gallery">gallery</Link></li>
+                <li className=""><Link to="/add-crewmates">add</Link></li>
+                <li className=""><Link to="/crewmates-gallery">gallery</Link></li>
             </ul>
         </div>
     );
