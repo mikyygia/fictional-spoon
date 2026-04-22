@@ -154,7 +154,7 @@ export default function Add(){
                                     checked={color === "brown"}
                                     onChange={e => setColor(e.target.value)}
                                 />
-                                <label htmlFor="brown">rainbow</label>
+                                <label htmlFor="brown">brown</label>
                             </div>
                         </fieldset>
                     </div>

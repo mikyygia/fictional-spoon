@@ -78,35 +78,3 @@ ul li:hover {
     margin: 10px;
     padding: 8px 0;
 }
-
-.crewmate.red {
-    box-shadow: 10px 5px 5px red;
-}
-
-.crewmate.green {
-    box-shadow: 10px 5px 5px green;
-}
-
-.crewmate.blue {
-    box-shadow: 10px 5px 5px blue;
-}
-
-.crewmate.purple {
-    box-shadow: 10px 5px 5px purple;
-}
-
-.crewmate.yellow {
-    box-shadow: 10px 5px 5px yellow;
-}
-
-.crewmate.orange {
-    box-shadow: 10px 5px 5px orange;
-}
-
-.crewmate.pink {
-    box-shadow: 10px 5px 5px pink;
-}
-
-.crewmate.brown {
-    box-shadow: 10px 5px 5px brown;
-}

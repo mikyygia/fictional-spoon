@@ -1,13 +1,27 @@
 import "../index.css"
-import { Link } from "react-router-dom";
+import { NavLink  } from "react-router-dom";
 
-export default function NavBar () {
+export default function NavBar ( {page} ) {
     return (
         <div className="navigation-bar">
             <ul>
-                <li className="current-page"><Link to="/">home</Link></li>
-                <li className=""><Link to="/add-crewmates">add</Link></li>
-                <li className=""><Link to="/crewmates-gallery">gallery</Link></li>
+                <li>
+                    <NavLink to="/" className={({ isActive }) => isActive ? "current-page" : ""}>
+                        home
+                    </NavLink >
+                </li>
+
+                <li>
+                    <NavLink to="/add-crewmates" className={({ isActive }) => isActive ? "current-page" : ""}>
+                        add
+                    </NavLink >
+                </li>
+
+                <li>
+                    <NavLink to="/crewmates-gallery" className={({ isActive }) => isActive ? "current-page" : ""}>
+                        gallery
+                    </NavLink >
+                </li>
             </ul>
         </div>
     );
